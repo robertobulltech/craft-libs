@@ -56,7 +56,7 @@
       "path": "examples/render.rs",
       "source_sha256": "0b512c65652e56267bb1928548ab49f8ae997107a55fb4db50debe5f94ace910",
       "source_git_blob": "1e6ae24f072b34f125d35d22a7612ce546b1fddf",
-      "sha256": "0b512c65652e56267bb1928548ab49f8ae997107a55fb4db50debe5f94ace910"
+      "sha256": "db963e37a3a640dee7c1bbee32ea8c62d6b51a50c1c2f074d16c174217340ea1"
     },
     {
       "path": "src/lib.rs",
